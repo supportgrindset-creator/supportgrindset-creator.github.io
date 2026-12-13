@@ -156,3 +156,46 @@ details p{color:var(--dim);margin:12px 0 0}
 .g-track{display:flex;gap:18px;overflow-x:auto;padding:0 0 24px;scroll-snap-type:x mandatory;scrollbar-width:thin;scrollbar-color:#33333A transparent}
 .g-track img{height:520px;width:auto;border-radius:22px;border:1px solid var(--line);scroll-snap-align:start;flex:none}
 @media (max-width:860px){.g-track img{height:420px}}
+
+/* ---- mobile fixes (must stay last) ---- */
+html,body{overflow-x:hidden}
+@media (max-width:860px){
+  .wrap{padding:0 20px}
+  .nav-in{gap:12px;height:60px}
+  .hero{padding:44px 0 56px}
+  .hero-in{grid-template-columns:1fr;gap:44px}
+  h1{font-size:42px}
+  .lead{font-size:17px;margin:18px 0 26px}
+  .cta-row .btn{width:100%;justify-content:center}
+  .pills{gap:6px}
+  .hero-shots{height:auto;display:flex;justify-content:center;align-items:flex-start;gap:12px}
+  .hero-shots .device{position:relative;right:auto;top:auto;transform:none;opacity:1}
+  .hero-shots .front{width:62%;max-width:260px;z-index:auto}
+  .hero-shots .back{width:48%;max-width:200px;margin-top:40px;opacity:.6}
+  .hero-shots .back{display:none}
+  .hero-shots .front{width:72%;max-width:280px}
+  .device{border-radius:30px;padding:7px}
+  .device img{border-radius:24px}
+  .strip-in{grid-template-columns:1fr 1fr}
+  .strip-in div{padding:26px 0;border-bottom:1px solid var(--line)}
+  .strip-in b{font-size:30px}
+  .gallery{padding:64px 0 24px}
+  .g-track img{height:380px;border-radius:18px}
+  .section{padding:64px 0}
+  .head-c{margin-bottom:36px}
+  h2{font-size:30px;margin-bottom:32px}
+  .feat{grid-template-columns:1fr;gap:28px;padding:40px 0}
+  .feat.rev .feat-img{order:0}
+  .feat-img{gap:12px}
+  .feat-img .device{width:70%;max-width:260px}
+  .feat-img.duo .device{width:48%;max-width:220px;margin-top:0}
+  .feat-img.duo .device:last-child{margin-top:28px}
+  .feat-txt h3{font-size:26px}
+  .feat-txt>p{font-size:16px}
+  .cards,.steps,.plans,.split{grid-template-columns:1fr;gap:14px}
+  .split{gap:32px}
+  .plan{padding:28px 24px}
+  .final{padding:80px 0}
+  .final .btn{width:100%;justify-content:center}
+  .foot-in{flex-direction:column;align-items:flex-start}
+}
